@@ -1,0 +1,5 @@
+# Ignore all compiled Java class files at any directory level
+*.class
+
+# Optional: Ignore VS Code workspace settings if you do not want to share them
+.vscode/
